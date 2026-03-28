@@ -44,7 +44,7 @@ Application.Run(form);
 
 ## Documentation
 
-- Controls(Control-Inventory)
+- [Controls](Control-Inventory)
 - Layout System
 - Animations
 - Styling
