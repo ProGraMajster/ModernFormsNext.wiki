@@ -15,11 +15,13 @@ It is responsible for:
 
 WindowKit separates UI from platform-specific implementations.
 
+```text
 ModernFormsNext (UI)
-        ↓
+    ↓
 WindowKit (abstraction)
-        ↓
+    ↓
 Platform backend (Windows / Linux / etc.)
+```
 
 ---
 
